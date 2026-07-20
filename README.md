@@ -23,7 +23,7 @@ It is a stack based approach , in which:
 2. traverse through the string and push and pop the index of characters based on the type of bracket 
 3. if ch = '(' then push else pop and then 
 4. update the maximum length
-5. if during popping stak becomes empty , then we push cirrent index , so that it would not remain empty , so that we can calculate length further , that is why we pushed -1 in the starting for the same reason
+5. if during popping stack becomes empty , then we push current index , so that it would not remain empty , so that we can calculate length further , that is why we pushed -1 in the starting for the same reason
 6. and then we print the maximum length
 
 ```
